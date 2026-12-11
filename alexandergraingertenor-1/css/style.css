@@ -290,6 +290,7 @@ h3 { font-size: 1.6rem; }
   color: var(--ag-muted);
 }
 .event p:last-child { margin-bottom: 0; }
+.photo-credits { font-size: 0.7rem; line-height: 1.5; }
 
 @media (max-width: 575.98px) {
   .event { flex-direction: column; gap: 1rem; }
