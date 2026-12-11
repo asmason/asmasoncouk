@@ -167,7 +167,7 @@ h3 { font-size: 1.6rem; }
 /* Hero (home) ---------------------------------------------------------------- */
 .hero {
   position: relative;
-  min-height: 88vh;
+  min-height: 66vh;
   display: flex;
   align-items: flex-end;
   color: var(--ag-white);
